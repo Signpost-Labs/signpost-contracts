@@ -20,6 +20,8 @@ import re
 import sys
 from pathlib import Path
 
+import utils.transport
+import utils.session
 REPO_ROOT = Path(__file__).resolve().parent.parent
 WASM_SIZES_PATH = REPO_ROOT / "abi" / "wasm-sizes.json"
 CPU_REPORT_PATH = REPO_ROOT / "cpu-cost-budget-report.txt"
